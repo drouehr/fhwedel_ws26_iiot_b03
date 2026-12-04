@@ -1,4 +1,4 @@
-# fhwedel_iiot_b03 — Ultrasonic Object Height Inspection System
+# FH Wedel WS26 IIoT Project Group B03 — Ultrasonic Object Height Inspection System
 
 Firmware and serial data-logging tools for an automated object height inspection subsystem built on the **ESP32-PICO-KIT V3** and an **HC-SR04** ultrasonic distance sensor.
 
